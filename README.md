@@ -290,6 +290,7 @@ n8n is a powerful, open-source workflow automation platform that enables you to 
 
 ### Testing & Debugging
 
+- **[Compare two n8n mission passes](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json)** - Import an n8n workflow that compares two mission passes using synthetic observations.
 - **[Workflow Tester](https://n8n.io/tools/tester)** - Test workflows online
 - **[Debug Console](https://n8n.io/tools/debug)** - Debug workflow issues
 - **[Performance Profiler](https://n8n.io/tools/profiler)** - Profile workflow performance
